@@ -1,0 +1,6 @@
+# robots.txt — Ismail Liaqat Cargo Transport
+User-agent: *
+Allow: /
+
+# Replace the domain below with your live domain
+Sitemap: https://ismailcargo.com/sitemap.xml
